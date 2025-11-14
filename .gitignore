@@ -26,3 +26,11 @@ Pods/
 *.swp
 *~.nib
 *.tmp
+
+# IDE
+.idea/
+.vscode/
+
+# Personal tokens (security)
+*.token
+*.key
