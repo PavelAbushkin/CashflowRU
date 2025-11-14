@@ -1,0 +1,42 @@
+[
+  {
+    "id": "EVT_001",
+    "type": "work_health",
+    "emotionalLevel": "medium",
+    "conditions": {
+      "minStress": 40,
+      "maxStress": 70,
+      "requiresOverwork": true
+    },
+    "noticedDescription": "Вы замечаете, что стали быстро уставать, хуже спите, раздражительность растёт. Коллеги и близкие замечают, что вы «на пределе».",
+    "noticedChoices": [
+      {
+        "text": "Сделать паузу и сократить нагрузку",
+        "consequences": {
+          "moneyDelta": -0.2,
+          "stressDelta": -20,
+          "healthDelta": 10,
+          "relationshipsDelta": 5
+        }
+      },
+      {
+        "text": "Игнорировать, «ещё немного потерплю ради денег»",
+        "consequences": {
+          "stressDelta": 10,
+          "healthDelta": -5,
+          "riskFutureEvent": "EVT_015"
+        }
+      }
+    ],
+    "missedDescription": "За последний год вы почти не отдыхали, работали на пределе. В какой-то момент организм не выдерживает: вы срываетесь, берёте больничный или вовсе теряете работу на время.",
+    "missedConsequences": {
+      "moneyDelta": -3,
+      "stressDelta": 25,
+      "healthDelta": -20,
+      "relationshipsDelta": -10,
+      "efficiencyMultiplier": 0.7
+    },
+    "learningNote": "Ранние сигналы выгорания дешевле и проще лечить, чем последствия полного срыва."
+  }
+]
+
